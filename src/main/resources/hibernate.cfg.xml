@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+<!--        &lt;!&ndash; JDBC connection settings &ndash;&gt;-->
+<!--        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>-->
+<!--        <property name="hibernate.connection.url">-->
+<!--        &lt;!&ndash;${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/paymentsdb} Hibernate’s .cfg.xml does not support the : default syntax &ndash;&gt;-->
+<!--            ${SPRING_DATASOURCE_URL}-->
+<!--        </property>-->
+<!--        <property name="hibernate.connection.username">postgres</property>-->
+<!--        <property name="hibernate.connection.password">postgres</property>-->
+
+        <!-- Hibernate properties -->
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Entity classes -->
+<!--        <mapping class="com.mzansifleet.core.dao.entity.Member"/>-->
+
+    </session-factory>
+</hibernate-configuration>
+
+
+        <!--All DataSource and Hibernate properties are loaded from the above-->
